@@ -1,49 +1,50 @@
 h1 {
     text-align: center;
-    font-size: 48px;
-    margin-top: 40px;
-    letter-spacing: 2px;
+    font-size: 6vh; 
+    margin-top: 5vh;
+    letter-spacing: 0.5vh;
 }
 
 body {
     margin: 0;
-    height: 100vh;
+    min-height: 100vh;
     background-color: #0a1a2f;
     color: white;
-    font-family: 'Seoge UI', Tahoma, sans-serif;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
 h3 {
     color: #cbd5e1;
     text-align: center;
-    font-size: 18px;
-}
-
-.botoes {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
+    font-size: 3vh;
 }
 
 h4 {
     color: #cbd5e1;
     text-align: center;
-    font-size: 15px;
+    font-size: 3.5vh;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 2vh;
+    flex-wrap: wrap;
 }
 
 button {
     background-color: #0a1a2f;
     color: white;
     border: none;
-    padding: 10px 18px;
-    border-radius: 12px;
-    font-size: 14px;
+    padding: 1.5vh 2vh;
+    border-radius: 1.5vh;
+    font-size: 2vh;
     cursor: pointer;
     transition: 0.3s;
 }
 
 button:hover {
-    background-color: 163a5f;
+    background-color: #163a5f;
     transform: scale(1.05);
 }
 
@@ -52,10 +53,34 @@ button:active {
 }
 
 .container {
-    max-width: 800px;
+    max-width: 900px;
     margin: auto;
-    padding: 20px;
+    padding: 5vh 3vh;
     background-color: rgba(255, 255, 255, 0.05);
-    border-radius: 15px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    border-radius: 4vh;
+    box-shadow: 0 0 4vh rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 4vh;
+    letter-spacing: 0.3vh;
+  }
+
+  .botoes {
+    flex-direction: column; /* agora funciona */
+    gap: 1.5vh;
+  }
+
+  button {
+    width: 100%;
+    font-size: 2.2vh;
+    padding: 2vh;
+  }
+
+  .container {
+    padding: 4vh 2vh;
+  }
 }
